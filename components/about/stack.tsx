@@ -295,7 +295,7 @@ function ChipPill({ chip }: { chip: Chip }): ReactNode {
               ? assetPath(chip.iconUrl)
               : `https://cdn.simpleicons.org/${chip.slug}`
           }
-          alt=""
+          alt={chip.label}
           width={18}
           height={18}
           className="h-5 w-5"

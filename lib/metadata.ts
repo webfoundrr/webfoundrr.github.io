@@ -6,7 +6,7 @@ export const siteConfig = {
   alternateName: "Mark Mukharamov",
   jobTitle: "Frontend-разработчик",
   description:
-    "Марк Мухарамов (Mark Mukharamov) — фронтенд-разработчик и энтузиаст информационной безопасности из Екатеринбурга. Портфолио: веб-проекты, Minecraft-серверы Центрального университета и CTF.",
+    "Марк Мухарамов (Mark Mukharamov) — фронтенд-разработчик и энтузиаст информационной безопасности из Екатеринбурга. Веб, Minecraft-серверы ЦУ и CTF.",
   url: "https://webfoundrr.github.io",
   basePath: "",
   ogImage: "/og-image.png",
@@ -56,7 +56,7 @@ export const baseMetadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   applicationName: siteConfig.name,
   title: {
-    default: `${siteConfig.personName} (${siteConfig.alternateName})`,
+    default: `${siteConfig.personName} (${siteConfig.alternateName}) — ${siteConfig.jobTitle}`,
     template: `%s | ${siteConfig.personName}`,
   },
   description: siteConfig.description,

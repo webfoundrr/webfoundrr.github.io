@@ -174,7 +174,7 @@ function CompanyLogo({ entry }: { entry: Entry }): ReactNode {
       {entry.slug ? (
         <img
           src={`https://cdn.simpleicons.org/${entry.slug}`}
-          alt=""
+          alt={entry.company}
           width={24}
           height={24}
           className="h-6 w-6"

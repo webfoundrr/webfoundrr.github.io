@@ -25,8 +25,10 @@ export function Hero(): ReactNode {
               </span>
             </h1>
 
-            <p className="text-foreground/65 max-w-[34ch] text-[22px] leading-[1.4] tracking-tight">
-              Превращаю сложный код в элегантные интерфейсы.
+            <p className="text-foreground/65 max-w-[38ch] text-[22px] leading-[1.4] tracking-tight">
+              Разрабатываю фронтенд и веб-проекты — от идеи до рабочего
+              результата. Фокус: производительность, безопасность,
+              поддерживаемость.
             </p>
 
             <HeroCtas />

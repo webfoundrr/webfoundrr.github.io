@@ -10,7 +10,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = createMetadata({
-  title: "Обо мне",
+  title: "Обо мне: фронтенд-разработчик и энтузиаст InfoSec",
   description:
     "Фронтенд-разработчик и энтузиаст информационной безопасности. Опыт, награды и контакты.",
   path: "/about",
